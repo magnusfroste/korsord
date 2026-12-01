@@ -601,7 +601,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-slate-100 flex flex-col h-screen">
       {/* Top Bar */}
-      <div className="bg-white p-4 shadow-sm z-10 flex justify-between items-center shrink-0 relative">
+      <div className="bg-white p-4 pl-24 shadow-sm z-10 flex justify-between items-center shrink-0 relative">
          <button onClick={() => setView('HOME')} className="p-2 bg-slate-100 rounded-full hover:bg-slate-200 z-20">
              <ArrowLeft className="text-slate-600" />
          </button>
