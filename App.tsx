@@ -374,7 +374,7 @@ export default function App() {
 
   if (view === 'HOME') {
     return (
-      <div className="min-h-screen bg-brand-light flex flex-col items-center p-4 overflow-y-auto">
+      <div className="min-h-screen bg-brand-light flex flex-col items-center px-4 pt-24 pb-4 overflow-y-auto">
         <header className="w-full max-w-2xl flex justify-between items-center mb-6 bg-white p-4 rounded-3xl shadow-lg relative">
            <div className="flex items-center gap-3">
                <div className="w-12 h-12 bg-accent-yellow rounded-full flex items-center justify-center border-4 border-orange-200">
