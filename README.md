@@ -1,15 +1,20 @@
 # Korsord
 
-Korsord på svenska för åk 1 till 6. Barnet löser korsord med emoji-bilder och ledtrådar – de
-yngsta drar hela ord till rätt rad, de lite äldre lägger bokstäver och de äldsta skriver som i ett
-vanligt korsord.
-
-**Spela:** https://korsord.skolappar.org · En del av [Skolappar](https://www.skolappar.org) – pedagogiska appar av föräldrar · öppen källkod (MIT)
+Korsordsäventyr för barn: dra bilden till rätt ord eller skriv bokstäverna själv. Fyra teman – djur, skolan, rymden och historia – med svenska ledtrådar. Rutnätet skapas i webbläsaren, så appen fungerar utan nät och utan konto.
 
 ![Korsord](public/kort.png)
 
-Började som ett Google AI Studio-projekt och körs nu fristående. Korsorden byggdes först av
-Gemini; nu skapas de lokalt från en egen ordbank.
+**Spela:** https://korsord.skolappar.org · **På Skolappar:** [skolappar.org/app/korsord](https://www.skolappar.org/app/korsord) · öppen källkod (MIT)
+
+## Läroplanen
+
+Korsord följer Lgr22 och tränar det här centrala innehållet:
+
+- **Svenska, åk 1–3 – Läsa och skriva:** Gemensamt och enskilt skrivande. Strategier för att skriva ord, meningar och olika typer av texter med anpassning till deras uppbyggnad och språkliga drag. Skapande av texter där ord och bild samspelar, såväl med som utan digitala verktyg. (SV.1-3.1.3)
+
+## Om Skolappar
+
+Korsord är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Korsord körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Vad du kan göra
 
@@ -64,35 +69,12 @@ components/DraggableWord.tsx ordkort att dra eller trycka på
 deploy/nginx.conf           nginx-konfiguration
 ```
 
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
 ## Licens
 
-MIT – se [LICENSE](LICENSE).
-
-## Play it
-
-**https://korsord.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
-In the catalogue: https://www.skolappar.org/app/27320409-9544-4814-a55c-cb6585327155
-
-> Korsordsäventyr för barn: dra bilden till rätt ord eller skriv bokstäverna själv. Fyra teman – djur, skolan, rymden och historia – med svenska ledtrådar. Rutnätet skapas i webbläsaren, så appen fungerar utan nät och utan konto.
-
-## About Skolappar
-
-[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
-children, made by parents who build apps for their own children with their AI agents. The apps are open
-source: free to play, free to share and free to build on.
-
-## Build your own
-
-Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
-build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
-
-Publish the app wherever you like:
-
-- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
-  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
-  pictures in Skolappar's style and AI of its own.
-- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
-
-## License
-
-MIT – free to use, share and change. See [LICENSE](LICENSE).
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
